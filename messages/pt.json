@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Walter Gonçalves — Desenvolvedor Full-Stack",
+    "description": "Portfólio de Walter Gonçalves, desenvolvedor full-stack em transição de Python para JavaScript/TypeScript."
+  },
+  "nav": {
+    "brand": "portfolio",
+    "about": "sobre",
+    "skills": "skills",
+    "projects": "projetos",
+    "contact": "contato"
+  },
+  "hero": {
+    "prompt": "whoami",
+    "name": "Walter Gonçalves",
+    "role": "Desenvolvedor Full-Stack",
+    "desc": "Construindo sistemas back-end robustos e migrando para o ecossistema JavaScript/TypeScript. Experiência prática com parsing de dados financeiros, APIs REST e interfaces em React.",
+    "cta1": "Ver Projetos",
+    "cta2": "Contato"
+  },
+  "about": {
+    "tag": "sobre-mim",
+    "title": "Sobre Mim",
+    "p1": "Comecei minha jornada como desenvolvedor com <strong>Python e Django</strong>, atuando em sistemas de parsing e processamento de dados durante meu estágio em uma empresa de tecnologia.",
+    "p2": "Atualmente estou expandindo minha stack para <strong>JavaScript, TypeScript, Node.js e React</strong>, através de um plano de estudos estruturado, aplicando o que aprendo em projetos reais.",
+    "p3": "Gosto de resolver problemas complexos de integração de dados e estou em busca da minha próxima oportunidade como desenvolvedor full-stack.",
+    "codeName": "'Walter Gonçalves'",
+    "codeRole": "'Full-Stack Developer'",
+    "codeBackground": "'Python → JS/TS'",
+    "codeLocation": "'Manaus, BR'",
+    "codeStatusComment": "// true"
+  },
+  "skills": {
+    "tag": "competências",
+    "title": "Skills",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "tools": "Ferramentas"
+  },
+  "projects": {
+    "tag": "repositórios",
+    "title": "Projetos",
+    "demo": "demo →",
+    "code": "código →",
+    "item1": {
+      "title": "Statement Parser Engine",
+      "desc": "Sistema de extração e normalização de extratos bancários de múltiplas instituições financeiras, com fallback via OCR para documentos corrompidos. Projeto de demonstração inspirado em desafios reais de parsing de PDF."
+    },
+    "item2": {
+      "title": "EcoDrop",
+      "desc": "Aplicativo de incentivo à reciclagem voltado para a região amazônica. Backend em FastAPI com PostgreSQL, deploy na Railway, frontend na Vercel."
+    },
+    "item3": {
+      "title": "Task Tracker Full-Stack",
+      "desc": "Aplicação de gerenciamento de tarefas construída durante meu processo de aprendizado da stack Node.js/TypeScript/NestJS/React, aplicando conceitos de API REST e autenticação."
+    }
+  },
+  "contact": {
+    "tag": "conexão",
+    "title": "Contato",
+    "desc": "Estou disponível para novas oportunidades como desenvolvedor. Vamos conversar?",
+    "email": "email",
+    "github": "github",
+    "linkedin": "linkedin"
+  },
+  "footer": {
+    "text": "© {year} Walter Gonçalves — Feito com Next.js e café"
+  }
+}

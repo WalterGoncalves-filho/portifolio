@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Walter Gonçalves — Full-Stack Developer",
+    "description": "Portfolio of Walter Gonçalves, a full-stack developer transitioning from Python to JavaScript/TypeScript."
+  },
+  "nav": {
+    "brand": "portfolio",
+    "about": "about",
+    "skills": "skills",
+    "projects": "projects",
+    "contact": "contact"
+  },
+  "hero": {
+    "prompt": "whoami",
+    "name": "Walter Gonçalves",
+    "role": "Full-Stack Developer",
+    "desc": "Building robust back-end systems and transitioning into the JavaScript/TypeScript ecosystem. Hands-on experience with financial data parsing, REST APIs and React interfaces.",
+    "cta1": "View Projects",
+    "cta2": "Contact"
+  },
+  "about": {
+    "tag": "about-me",
+    "title": "About Me",
+    "p1": "I started my developer journey with <strong>Python and Django</strong>, working on data parsing and processing systems during my internship at a technology company.",
+    "p2": "I'm currently expanding my stack to <strong>JavaScript, TypeScript, Node.js and React</strong>, following a structured self-study plan and applying what I learn to real projects.",
+    "p3": "I enjoy solving complex data integration problems and I'm looking for my next opportunity as a full-stack developer.",
+    "codeName": "'Walter Gonçalves'",
+    "codeRole": "'Full-Stack Developer'",
+    "codeBackground": "'Python → JS/TS'",
+    "codeLocation": "'Manaus, BR'",
+    "codeStatusComment": "// true"
+  },
+  "skills": {
+    "tag": "skills",
+    "title": "Skills",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "tools": "Tools"
+  },
+  "projects": {
+    "tag": "repositories",
+    "title": "Projects",
+    "demo": "demo →",
+    "code": "code →",
+    "item1": {
+      "title": "Statement Parser Engine",
+      "desc": "A parsing and normalization engine for bank statements across multiple financial institutions, with OCR fallback for corrupted documents. Demo project inspired by real-world PDF parsing challenges."
+    },
+    "item2": {
+      "title": "EcoDrop",
+      "desc": "A recycling incentive app built for the Amazon region. FastAPI + PostgreSQL backend, deployed on Railway, frontend on Vercel."
+    },
+    "item3": {
+      "title": "Task Tracker Full-Stack",
+      "desc": "A task management app built while learning the Node.js/TypeScript/NestJS/React stack, applying REST API and authentication concepts."
+    }
+  },
+  "contact": {
+    "tag": "connect",
+    "title": "Contact",
+    "desc": "I'm available for new opportunities as a developer. Let's talk?",
+    "email": "email",
+    "github": "github",
+    "linkedin": "linkedin"
+  },
+  "footer": {
+    "text": "© {year} Walter Gonçalves — Built with Next.js and coffee"
+  }
+}
