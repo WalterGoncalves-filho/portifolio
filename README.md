@@ -59,3 +59,5 @@ estágio, confirme com a empresa o que pode ser divulgado.
 - TypeScript
 - Tailwind CSS
 - next-intl (i18n)
+
+- `so modificando`
